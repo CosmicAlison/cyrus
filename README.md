@@ -1,5 +1,5 @@
 # Cyrus: Autonomous Space Weather Defense System
-
+## Demo: [link](https://drive.google.com/file/d/10-vq7ulFM9k0xDZbafrHTXQiYQrqSqoX/view?usp=sharing)
 Cyrus turns NASA/IBM's **Surya** solar foundation model into a live, tick-based
 threat-detection service, and pipes its predictions through a 5-agent
 LangGraph response system that assesses risk and issues real (simulated)
@@ -7,7 +7,7 @@ protective actions across satellite, grid, and communications infrastructure —
 visualized on a real-time 3D dashboard.
 ---
 
-## What we built
+## What I built
 
 **`surya_service`** — a Python inference service that loads NASA's Surya
 366M-parameter foundation model plus LoRA-adapted heads for four downstream
